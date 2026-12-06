@@ -232,6 +232,11 @@ const Header: React.FC<HeaderProps> = ({ openMobileMenu }) => {
                         </Link>
                         <ul className={styles.children}>
                             <li>
+                                <Link to="/projecten/sankofa-voices/" activeClassName={styles.activeMenuItem}>
+                                    Sankofa Voices
+                                </Link>
+                            </li>
+                            <li>
                                 <Link to="/projecten/sankofa-journey/" activeClassName={styles.activeMenuItem}>
                                     Sankofa Journey
                                 </Link>

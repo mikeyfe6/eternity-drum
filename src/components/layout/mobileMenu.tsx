@@ -181,6 +181,24 @@ const MobileMenu: React.FC<MobileMenuProps> = ({ isOpen, closeMenu }) => {
                         <ul>
                             <li>
                                 <Link
+                                    to="/projecten/sankofa-voices/"
+                                    activeClassName={styles.activeMenuItem}
+                                    onClick={handleMenuItemClick}
+                                >
+                                    Sankofa Voices
+                                </Link>
+                            </li>
+                            <li>
+                                <Link
+                                    to="/projecten/sankofa-journey/"
+                                    activeClassName={styles.activeMenuItem}
+                                    onClick={handleMenuItemClick}
+                                >
+                                    Sankofa Journey
+                                </Link>
+                            </li>
+                            <li>
+                                <Link
                                     to="/projecten/sankofa-academy/"
                                     activeClassName={styles.activeMenuItem}
                                     onClick={handleMenuItemClick}
