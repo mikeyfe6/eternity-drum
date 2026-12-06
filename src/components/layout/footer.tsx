@@ -149,10 +149,16 @@ const Footer = () => {
                     </div>
 
                     <div className={styles.footerColumn}>
-                        <span className="as-h4">Recente Posts</span>
+                        <span className="as-h4">Actualiteiten</span>
                         <ul>
                             <li>
-                                <Link to="/nieuws/bijlmer-drum-festival-2025/">Bijlmer Drum Festival 2025</Link>
+                                <Link to="/projecten/sankofa-voices/">Sankofa Voices</Link>
+                            </li>
+                            <li>
+                                <Link to="/projecten/sankofa-journey/">Sankofa Journey</Link>
+                            </li>
+                            <li>
+                                <Link to="/projecten/bijlmer-drum-festival/">Bijlmer Drum Festival 2026</Link>
                             </li>
                             <li>
                                 <Link to="/nieuws/kwasi-en-yaw/">Kwasi & Yaw</Link>
@@ -167,9 +173,6 @@ const Footer = () => {
                             </li> */}
                             <li>
                                 <Link to="/projecten/sankofa-academy/">Sankofa Academy</Link>
-                            </li>
-                            <li>
-                                <Link to="/drumworkshops/summerschool-2021/">Summerschool 2021</Link>
                             </li>
                             {/* <li>
                                 <Link to="/drumworkshops/summerschool-2020/">

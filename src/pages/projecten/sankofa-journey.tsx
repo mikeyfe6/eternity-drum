@@ -31,7 +31,7 @@ const SankofaJourney: React.FC<PageProps> = () => {
                     <div>
                         <h2>Sankofa Journey</h2>
                         <p>
-                            Sankofa Journey is een jongerenproject van Stichting Eternity Percussion waarin het
+                            <b>Sankofa Journey</b> is een jongerenproject van Stichting Eternity Percussion waarin het
                             trans-Atlantisch slavernijverleden en de betekenis daarvan voor het heden centraal staan.
                         </p>
                         <p>
@@ -42,9 +42,11 @@ const SankofaJourney: React.FC<PageProps> = () => {
                             identiteit van jongeren.
                         </p>
                         <p>
-                            Sankofa Journey is mede mogelijk gemaakt door het Ministerie van Binnenlandse Zaken en
-                            Koninkrijksrelaties in het kader van de Subsidieregeling Maatschappelijke initiatieven
-                            trans-Atlantisch slavernijverleden voor Europees Nederland (SUMS-NL).
+                            <i>
+                                Sankofa Journey is mede mogelijk gemaakt door het Ministerie van Binnenlandse Zaken en
+                                Koninkrijksrelaties in het kader van de Subsidieregeling Maatschappelijke initiatieven
+                                trans-Atlantisch slavernijverleden voor Europees Nederland (SUMS-NL).
+                            </i>
                         </p>
                     </div>
                     <div>

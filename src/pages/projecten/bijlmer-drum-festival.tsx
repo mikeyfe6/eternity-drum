@@ -27,25 +27,28 @@ const BijlmerDrumFestival: React.FC<PageProps> = () => {
                     <div>
                         <h2>Bijlmer Drum Festival 2026</h2>
                         <p>
-                            Op 27 en 29 november 2026 organiseerde Stichting Eternity Percussion het{" "}
+                            Op <u>27 en 29 november 2026</u> organiseerde Stichting Eternity Percussion het{" "}
                             <b>Bijlmer Drum Festival</b> in Amsterdam Zuidoost. Tijdens deze editie stonden de rijke
                             muzikale tradities van de Afrikaanse diaspora, talentontwikkeling en percussie als
                             podiumkunst centraal.
                         </p>
                         <p>
-                            Op vrijdag 27 november vond bij South East Drum Academy (SEDA) het muzikale seminar ‘Van
-                            Apinti tot Kaseko’ plaats, met aandacht voor de muzikale erfenis van Afro-Surinaamse ritmes
-                            en een liveoptreden van Black Harmony.
+                            Op <u>vrijdag 27 november</u> vond bij South East Drum Academy (SEDA) het muzikale seminar
+                            ‘Van Apinti tot Kaseko’ plaats, met aandacht voor de muzikale erfenis van Afro-Surinaamse
+                            ritmes en een liveoptreden van Black Harmony.
                         </p>
                         <p>
-                            Op zondag 29 november werd het festival afgesloten met een energieke live showcase in het
-                            Bijlmer Parktheater, met optredens van Eternity Kids, Young Eternity, Bijlmer Steelband,
+                            Op <u>zondag 29 november</u> werd het festival afgesloten met een energieke live showcase in
+                            het Bijlmer Parktheater, met optredens van Eternity Kids, Young Eternity, Bijlmer Steelband,
                             Five Star, Bijlmer Fanfare en Ritmo Percussion.
                         </p>
                         <p>
                             Met het Bijlmer Drum Festival brengt Eternity verschillende generaties samen en draagt de
                             stichting bij aan het behoud, de ontwikkeling en de zichtbaarheid van percussie en cultureel
-                            erfgoed. Het Bijlmer Drum Festival 2026 is mede mogelijk gemaakt door de Gemeente Amsterdam.
+                            erfgoed.
+                        </p>
+                        <p>
+                            <i>Het Bijlmer Drum Festival 2026 is mede mogelijk gemaakt door de Gemeente Amsterdam.</i>
                         </p>
                     </div>
                     <div>

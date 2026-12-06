@@ -25,13 +25,13 @@ const SankofaVoices: React.FC<PageProps> = () => {
                     <div>
                         <h2>Sankofa Voices</h2>
                         <p>
-                            Sankofa Voices is een gezamenlijk initiatief van Stichting Untold en Stichting Eternity
-                            Percussion.
+                            <b>Sankofa Voices</b> is een gezamenlijk initiatief van Stichting Untold en Stichting
+                            Eternity Percussion.
                         </p>
 
                         <p>
-                            Van september 2026 tot en met juni 2027 organiseren beide organisaties in Amsterdam en
-                            Rotterdam inspirerende bijeenkomsten voor jongeren en volwassenen over het Nederlandse
+                            <u>Van september 2026 tot en met juni 2027</u> organiseren beide organisaties in Amsterdam
+                            en Rotterdam inspirerende bijeenkomsten voor jongeren en volwassenen over het Nederlandse
                             slavernijverleden en de doorwerking daarvan in het heden. Door middel van interactieve
                             workshops, dialogen, erfgoedactiviteiten en artistieke optredens nemen deskundigen en
                             artiesten de deelnemers mee in verschillende thema’s rondom geschiedenis, identiteit,
@@ -47,8 +47,10 @@ const SankofaVoices: React.FC<PageProps> = () => {
                             Bijlmer Parktheater, als onderdeel van de zevende editie van het Black Heritage Festival.
                         </p>
                         <p>
-                            Sankofa Voices wordt mede mogelijk gemaakt door het Herdenkingscomité Slavernijverleden, het
-                            Cultuurfonds en VSBfonds.
+                            <i>
+                                Sankofa Voices wordt mede mogelijk gemaakt door het Herdenkingscomité Slavernijverleden,
+                                het Cultuurfonds en VSBfonds.
+                            </i>
                         </p>
                     </div>
                     <div>
