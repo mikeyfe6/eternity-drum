@@ -8,10 +8,12 @@ const LightBox = ({
     image,
     alt,
     lazy = true,
+    objectFit,
 }: {
     image: IGatsbyImageData | undefined;
     alt: string;
     lazy?: boolean;
+    objectFit?: "contain" | "cover" | "fill" | "none" | "scale-down";
 }) => {
     const [isModalOpen, setIsModalOpen] = useState(false);
 
@@ -46,7 +48,7 @@ const LightBox = ({
         <>
             {imageData && (
                 <div onClick={openModal} style={{ cursor: "pointer" }}>
-                    <GatsbyImage image={imageData} alt={alt} loading={lazy ? "lazy" : "eager"} />
+                    <GatsbyImage image={imageData} alt={alt} loading={lazy ? "lazy" : "eager"} objectFit={objectFit} />
                 </div>
             )}
 

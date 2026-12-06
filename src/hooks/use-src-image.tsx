@@ -70,6 +70,21 @@ interface SrcImagesQuery {
             gatsbyImageData: IGatsbyImageData;
         };
     };
+    sankofaJourneyOne: {
+        childImageSharp: {
+            gatsbyImageData: IGatsbyImageData;
+        };
+    };
+    sankofaJourneyTwo: {
+        childImageSharp: {
+            gatsbyImageData: IGatsbyImageData;
+        };
+    };
+    sankofaJourneyThree: {
+        childImageSharp: {
+            gatsbyImageData: IGatsbyImageData;
+        };
+    };
 }
 
 export const useSrcImages = () => {
@@ -81,7 +96,7 @@ export const useSrcImages = () => {
                     gatsbyImageData
                 }
             }
-            midzomerlatest: file(relativePath: { eq: "midzomerlogo-latest.jpeg" }) {
+            midzomerlatest: file(relativePath: { eq: "projects/midzomerlogo-latest.jpeg" }) {
                 childImageSharp {
                     gatsbyImageData
                 }
@@ -93,29 +108,29 @@ export const useSrcImages = () => {
                     gatsbyImageData
                 }
             }
-            midzomer: file(relativePath: { eq: "midzomerlogo.jpg" }) {
+            midzomer: file(relativePath: { eq: "projects/midzomerlogo.jpg" }) {
                 childImageSharp {
                     gatsbyImageData
                 }
             }
 
-            # // sankofa
-            sankofaB: file(relativePath: { eq: "sankofa-2.jpg" }) {
+            # // sankofa academy
+            sankofaB: file(relativePath: { eq: "projects/sankofa-2.jpg" }) {
                 childImageSharp {
                     gatsbyImageData(width: 1000)
                 }
             }
-            sankofaF: file(relativePath: { eq: "sankofa-1.jpg" }) {
+            sankofaF: file(relativePath: { eq: "projects/sankofa-1.jpg" }) {
                 childImageSharp {
                     gatsbyImageData(width: 1000)
                 }
             }
-            rotpF: file(relativePath: { eq: "rotp-front.jpeg" }) {
+            rotpF: file(relativePath: { eq: "actual/rotp-front.jpeg" }) {
                 childImageSharp {
                     gatsbyImageData(width: 1000)
                 }
             }
-            rotpB: file(relativePath: { eq: "rotp-back.jpeg" }) {
+            rotpB: file(relativePath: { eq: "actual/rotp-back.jpeg" }) {
                 childImageSharp {
                     gatsbyImageData(width: 1000)
                 }
@@ -139,7 +154,7 @@ export const useSrcImages = () => {
             }
 
             # // seda
-            seda: file(relativePath: { eq: "seda-logo.jpg" }) {
+            seda: file(relativePath: { eq: "seda/seda-logo.jpg" }) {
                 childImageSharp {
                     gatsbyImageData
                 }
@@ -154,6 +169,23 @@ export const useSrcImages = () => {
             umuntuB: file(relativePath: { eq: "theater/umuntu-back.jpg" }) {
                 childImageSharp {
                     gatsbyImageData
+                }
+            }
+
+            # // sankofa journey
+            sankofaJourneyOne: file(relativePath: { eq: "projects/sankofa-journey-1.jpg" }) {
+                childImageSharp {
+                    gatsbyImageData(width: 1000)
+                }
+            }
+            sankofaJourneyTwo: file(relativePath: { eq: "projects/sankofa-journey-2.jpg" }) {
+                childImageSharp {
+                    gatsbyImageData(width: 1000)
+                }
+            }
+            sankofaJourneyThree: file(relativePath: { eq: "projects/sankofa-journey-3.jpg" }) {
+                childImageSharp {
+                    gatsbyImageData(width: 1000)
                 }
             }
         }
@@ -173,5 +205,8 @@ export const useSrcImages = () => {
         seda: data.seda.childImageSharp.gatsbyImageData,
         umuntuF: data.umuntuF.childImageSharp.gatsbyImageData,
         umuntuB: data.umuntuB.childImageSharp.gatsbyImageData,
+        sankofaJourneyOne: data.sankofaJourneyOne.childImageSharp.gatsbyImageData,
+        sankofaJourneyTwo: data.sankofaJourneyTwo.childImageSharp.gatsbyImageData,
+        sankofaJourneyThree: data.sankofaJourneyThree.childImageSharp.gatsbyImageData,
     };
 };

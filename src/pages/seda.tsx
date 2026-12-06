@@ -91,7 +91,7 @@ const Seda: React.FC<PageProps> = () => {
                             alt={`Jonge SEDA huurders`}
                             width={475}
                         />
-                        <StaticImage src="../images/seda-logo.jpg" alt={`SEDA Logo`} width={375} />
+                        <StaticImage src="../images/seda/seda-logo.jpg" alt={`SEDA Logo`} width={375} />
                     </div>
                 </div>
             </section>

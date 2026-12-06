@@ -163,13 +163,13 @@ const Header: React.FC<HeaderProps> = ({ openMobileMenu }) => {
                         </Link>
                         <ul className={styles.children}>
                             <li>
-                                <Link to="/drumworkshops/summerschool-2020/" activeClassName={styles.activeMenuItem}>
-                                    Eternity Summerschool 2020
+                                <Link to="/drumworkshops/summerschool-2021/" activeClassName={styles.activeMenuItem}>
+                                    Eternity Summerschool 2021
                                 </Link>
                             </li>
                             <li>
-                                <Link to="/drumworkshops/summerschool-2021/" activeClassName={styles.activeMenuItem}>
-                                    Eternity Summerschool 2021
+                                <Link to="/drumworkshops/summerschool-2020/" activeClassName={styles.activeMenuItem}>
+                                    Eternity Summerschool 2020
                                 </Link>
                             </li>
                         </ul>
@@ -231,6 +231,11 @@ const Header: React.FC<HeaderProps> = ({ openMobileMenu }) => {
                             Projecten
                         </Link>
                         <ul className={styles.children}>
+                            <li>
+                                <Link to="/projecten/sankofa-journey/" activeClassName={styles.activeMenuItem}>
+                                    Sankofa Journey
+                                </Link>
+                            </li>
                             <li>
                                 <Link to="/projecten/sankofa-academy/" activeClassName={styles.activeMenuItem}>
                                     Sankofa Academy

@@ -101,3 +101,8 @@
     text-decoration-color: $tertiary-color;
     text-underline-offset: 4px;
 }
+
+[data-full-width] {
+    width: 100% !important;
+    max-width: 100% !important;
+}

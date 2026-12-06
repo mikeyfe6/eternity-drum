@@ -18,7 +18,7 @@
   },
   "license": "0BSD",
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.1165.0",
+    "@aws-sdk/client-s3": "^3.1185.0",
     "@contentful/rich-text-react-renderer": "^16.2.2",
     "@contentful/rich-text-types": "^17.2.7",
     "@fortawesome/fontawesome-svg-core": "^7.3.1",
@@ -27,7 +27,7 @@
     "@fortawesome/free-solid-svg-icons": "^7.3.1",
     "@fortawesome/react-fontawesome": "^3.5.0",
     "@mdx-js/react": "^3.1.1",
-    "framer-motion": "^14.12.0",
+    "framer-motion": "^15.0.1",
     "gatsby": "^5.16.1",
     "gatsby-adapter-netlify": "^1.4.0",
     "gatsby-plugin-canonical-urls": "^5.16.0",
@@ -50,23 +50,23 @@
     "react": "^19.3.1",
     "react-datepicker": "^9.1.0",
     "react-dom": "^19.3.1",
-    "sass": "^1.108.1",
-    "swiper": "^14.4.0"
+    "sass": "^1.108.2",
+    "swiper": "^14.5.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.3.0",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "@typescript-eslint/eslint-plugin": "^8.72.2",
-    "@typescript-eslint/parser": "^8.72.2",
-    "eslint": "^10.14.0",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
+    "@typescript-eslint/parser": "^8.74.0",
+    "eslint": "^10.16.0",
     "eslint-config-airbnb-typescript": "^18.0.0",
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^7.1.1",
-    "stylelint": "^17.16.0",
+    "stylelint": "^18.2.0",
     "stylelint-config-prettier-scss": "^1.0.0",
-    "stylelint-config-standard-scss": "^17.0.0",
+    "stylelint-config-standard-scss": "^18.0.0",
     "typescript": "^7.0.2"
   },
-  "packageManager": "yarn@4.18.1"
+  "packageManager": "yarn@4.19.0"
 }

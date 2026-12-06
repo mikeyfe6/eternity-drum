@@ -397,6 +397,18 @@
                     }
                 }
             }
+
+            &.alternative {
+                > :nth-child(2) {
+                    [data-gatsby-image-wrapper] {
+                        height: 100%;
+                    }
+
+                    @include mobile {
+                        max-width: rem-calc(825);
+                    }
+                }
+            }
         }
 
         &.list {
