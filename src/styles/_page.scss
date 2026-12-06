@@ -398,6 +398,14 @@
                 }
             }
 
+            &.image {
+                > :nth-child(2) {
+                    @include mobile {
+                        max-width: rem-calc(575);
+                    }
+                }
+            }
+
             &.alternative {
                 > :nth-child(2) {
                     [data-gatsby-image-wrapper] {
@@ -412,7 +420,7 @@
         }
 
         &.list {
-            max-width: rem-calc(1500);
+            max-width: rem-calc(1200);
             margin-left: auto;
             margin-right: auto;
 
