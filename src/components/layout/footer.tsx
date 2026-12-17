@@ -67,11 +67,11 @@ const Footer = () => {
                     <div className={styles.footerColumn}>
                         <span className="as-h4">Contactgegevens</span>
                         <p>
-                            <em>
-                                <b>{companyName}</b>
-                            </em>
+                            <b>{companyName}</b>
                         </p>
-                        <small>Bezoekadres:</small>
+                        <small>
+                            <u>Bezoekadres</u>
+                        </small>
                         <ul>
                             <li>
                                 <b>SEDA</b>
@@ -87,7 +87,9 @@ const Footer = () => {
                             </li>
                             <li>{`${visitingPostalCode} ${city}`}</li>
                         </ul>
-                        <small>Postadres:</small>
+                        <small>
+                            <u>Postadres</u>
+                        </small>
                         <ul>
                             <li>
                                 <b>Bijlmer Parktheater</b>
@@ -297,29 +299,19 @@ const Footer = () => {
                         <NewsletterForm />
                         <div className={styles.footerFbPlugin}>
                             <div id="fb-root"></div>
-
                             <div
                                 className="fb-page"
-                                data-href="https://www.facebook.com/EternityDrum"
+                                data-href={facebookUrl}
                                 data-tabs=""
-                                data-width=""
+                                data-width="340"
                                 data-height=""
                                 data-small-header="false"
                                 data-adapt-container-width="true"
                                 data-hide-cover="false"
                                 data-show-facepile="true"
-                                data-lazy="true"
                             >
-                                <blockquote
-                                    cite="https://www.facebook.com/EternityDrum"
-                                    className="fb-xfbml-parse-ignore"
-                                    hidden
-                                >
-                                    <a
-                                        href="https://www.facebook.com/EternityDrum"
-                                        rel="noopener noreferrer"
-                                        target="_blank"
-                                    >
+                                <blockquote cite={facebookUrl} className="fb-xfbml-parse-ignore" hidden>
+                                    <a href={facebookUrl} rel="noopener noreferrer" target="_blank">
                                         Percussionband Eternity
                                     </a>
                                 </blockquote>

@@ -14,8 +14,8 @@ const siteMetadata = {
 	image: `/ep-logo.png`,
 
 	twitterUsername: `@eternitydrum`,
-	facebookUrl: `https://www.facebook.com/EternityDrum/`,
-	instagramUrl: `https://www.instagram.com/percussionband_eternity/`,
+	facebookUrl: `https://www.facebook.com/EternityDrum`,
+	instagramUrl: `https://www.instagram.com/percussionband_eternity`,
 	linkedinUrl: `#!`,
 	youtubeUrl: `https://www.youtube.com/@eternitydrum`,
 
@@ -72,7 +72,6 @@ const config: GatsbyConfig = {
 				host: process.env.CONTENTFUL_HOST,
 			},
 		},
-		'gatsby-plugin-mdx',
 		{
 			resolve: 'gatsby-source-filesystem',
 			options: {
