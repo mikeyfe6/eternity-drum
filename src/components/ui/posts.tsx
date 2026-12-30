@@ -3,8 +3,12 @@ import * as React from "react";
 import { graphql, useStaticQuery, Link } from "gatsby";
 
 import { GatsbyImage, getImage, IGatsbyImageData } from "gatsby-plugin-image";
+import { SwiperSlide } from "swiper/react";
+
+import CardSlider from "./cardSlider";
 
 import * as styles from "../../styles/modules/components/posts.module.scss";
+import * as headingStyles from "../../styles/modules/components/section-heading.module.scss";
 
 interface Post {
     title: string;
@@ -69,11 +73,21 @@ const Berichten: React.FC = () => {
     };
 
     return (
-        <section className={styles.posts}>
-            <h2 className="page-subtitle">Berichten</h2>
+        <section aria-labelledby="posts-title">
+            <div className={headingStyles.heading}>
+                <div>
+                    <span className={headingStyles.eyebrow}>Nieuws. Verhalen. Updates.</span>
+                    <h2 id="posts-title" className="page-subtitle">
+                        Berichten
+                    </h2>
+                </div>
+                <Link to="/nieuws/" className={`${headingStyles.action} ${headingStyles.headerAction}`}>
+                    Bekijk alle berichten
+                </Link>
+            </div>
 
             {visiblePosts.length > 0 ?
-                <ul>
+                <CardSlider paginationBulletMessage="Ga naar bericht {{index}}">
                     {visiblePosts.map(({ title, id, postType, publishedDate, featuredImage, excerpt, slug }) => {
                         const formattedDate = new Date(publishedDate);
 
@@ -82,7 +96,7 @@ const Berichten: React.FC = () => {
                         const image = featuredImage?.gatsbyImageData ? getImage(featuredImage.gatsbyImageData) : null;
 
                         return (
-                            <li key={id}>
+                            <SwiperSlide key={id} tag="li" className={styles.post}>
                                 <Link to={`/nieuws/${slug}/`}>
                                     <GatsbyImage
                                         image={image!}
@@ -106,11 +120,15 @@ const Berichten: React.FC = () => {
                                         <Link to={`/nieuws/${slug}/`}>Lees meer...</Link>
                                     </div>
                                 </div>
-                            </li>
+                            </SwiperSlide>
                         );
                     })}
-                </ul>
+                </CardSlider>
             :   <p>(Nog) geen berichten...</p>}
+
+            <Link to="/nieuws/" className={`${headingStyles.action} ${headingStyles.sliderAction}`}>
+                Bekijk alle berichten
+            </Link>
         </section>
     );
 };

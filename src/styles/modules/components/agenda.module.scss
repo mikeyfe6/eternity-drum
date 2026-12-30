@@ -1,0 +1,114 @@
+@use "../../customs" as *;
+
+.agenda {
+    @include space;
+}
+
+.groups {
+    display: grid;
+    gap: rem-calc(16);
+}
+
+.group {
+    display: flex;
+    flex-direction: column;
+    gap: rem-calc(16);
+    padding: rem-calc(20);
+    border-radius: $border-radius-md;
+    background: $smoke-color;
+
+    @include tablet {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: rem-calc(24);
+        padding: rem-calc(24);
+    }
+
+    > h3 {
+        margin: 0;
+        color: $primary-color;
+
+        @include tablet {
+            flex: 0 0 rem-calc(180);
+        }
+    }
+}
+
+.event-list {
+    display: grid;
+    flex: 1;
+    gap: rem-calc(12);
+    min-width: 0;
+
+    @include phablet {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.event {
+    display: flex;
+    min-width: 0;
+    overflow: hidden;
+    border-radius: $border-radius-sm;
+    background: $primary-color;
+    color: $white-color;
+}
+
+.date {
+    display: flex;
+    flex: 0 0 rem-calc(100);
+    align-items: center;
+    justify-content: center;
+    padding: rem-calc(12);
+    background: $secondary-color;
+    color: $primary-color;
+    font-size: rem-calc(14);
+    font-weight: 700;
+    line-height: 1.3;
+    text-align: center;
+}
+
+.details {
+    min-width: 0;
+    padding: rem-calc(16);
+
+    h4 {
+        margin: rem-calc(4 0);
+        color: $white-color;
+    }
+
+    p {
+        color: $smoke-color;
+        font-size: rem-calc(14);
+    }
+
+    a {
+        display: inline-block;
+        margin-top: rem-calc(12);
+        color: $secondary-color;
+        font-weight: 700;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+
+        &:hover {
+            color: $white-color;
+        }
+
+        &:focus-visible {
+            outline: 2px solid $secondary-color;
+            outline-offset: 3px;
+        }
+    }
+}
+
+.type {
+    color: $secondary-color;
+    font-size: rem-calc(12);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.empty {
+    color: $primary-color;
+}

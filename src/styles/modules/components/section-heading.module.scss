@@ -1,0 +1,63 @@
+@use "../../customs" as *;
+
+.heading {
+    display: flex;
+    flex-direction: column;
+    gap: rem-calc(8);
+    margin-bottom: rem-calc(24);
+
+    @include mobile {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: rem-calc(24);
+        margin-bottom: rem-calc(32);
+    }
+
+    h2 {
+        margin-bottom: 0;
+        color: $primary-color;
+    }
+
+    p {
+        max-width: rem-calc(380);
+        color: $primary-color;
+    }
+}
+
+.eyebrow {
+    color: $tertiary-color;
+    font-size: rem-calc(13);
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.action {
+    @include button($primary-color, $white-color, $primary-color, $secondary-color);
+
+    width: fit-content;
+    text-decoration: none;
+
+    &:focus-visible {
+        outline: 3px solid $tertiary-color;
+        outline-offset: 3px;
+    }
+}
+
+.header-action {
+    display: none;
+
+    @include mobile {
+        display: flex;
+    }
+}
+
+.slider-action {
+    margin-top: rem-calc(8);
+    margin-inline: auto;
+
+    @include mobile {
+        display: none;
+    }
+}

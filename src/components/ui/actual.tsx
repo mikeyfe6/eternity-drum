@@ -8,75 +8,33 @@ import YouTubePlayer from "./youtubePlayer";
 import LightBox from "../plugins/lightbox";
 
 import * as styles from "../../styles/modules/components/actual.module.scss";
+import * as headingStyles from "../../styles/modules/components/section-heading.module.scss";
+
+const items = [
+    { key: "onderscheiding-orlando-ceder", category: "Artikel", title: "Onderscheiding Orlando Ceder" },
+    {
+        key: "docent-percussie-talentontwikkeling",
+        category: "Vacature",
+        title: "Docent Percussie & Talentontwikkeling",
+    },
+    {
+        key: "projectleider-jeugd-talentontwikkeling",
+        category: "Vacature",
+        title: "Projectleider Jeugd & Talentontwikkeling",
+    },
+    { key: "notting-hill-carnival", category: "Artikel", title: "Notting Hill Carnival 2025" },
+    { key: "sankofa-media", category: "Media", title: "Sankofa Academy" },
+    { key: "sankofa-workshops", category: "Workshops", title: "Sankofa Academy" },
+    { key: "summerschool-2021", category: "Workshops", title: "Eternity Summerschool 2021" },
+    { key: "building-strong-communities", category: "Artikel", title: "Building Strong Communities" },
+    { key: "drum-academy", category: "Artikel", title: "Drum Academy" },
+    { key: "summerschool-2020", category: "Workshops", title: "Eternity Summerschool 2020" },
+    { key: "rite-of-passage", category: "Artikel", title: "Rite Of Passage" },
+];
 
 const Actualiteiten: React.FC = () => {
     const { sankofaB, sankofaF, rotpF, rotpB } = useSrcImages();
     const [activeButton, setActiveButton] = useState<number>(0);
-
-    const toggleCollapsible = (index: number) => {
-        setActiveButton((prevIndex) => (prevIndex === index ? prevIndex : index));
-    };
-
-    const buttons = [
-        <>
-            <span>Artikel</span>
-            <p>Onderscheiding Orlando Ceder</p>
-        </>,
-        <>
-            <span>Vacature</span>
-            <p>Docent Percussie & Talentontwikkeling</p>
-        </>,
-        <>
-            <span>Vacature</span>
-            <p>Projectleider Jeugd & Talentontwikkeling</p>
-        </>,
-        <>
-            <span>Artikel</span>
-            <p>Notting Hill Carnival 2025</p>
-        </>,
-        <>
-            <span>Media</span>
-            <p>Sankofa Academy</p>
-        </>,
-        <>
-            <span>Workshops</span>
-            <p>Sankofa Academy</p>
-        </>,
-        <>
-            <span>Workshops</span>
-            <p>Eternity Summerschool 2021</p>
-        </>,
-        <>
-            <span>Artikel</span>
-            <p>Building Strong Communities</p>
-        </>,
-        <>
-            <span>Artikel</span>
-            <p>Drum Academy</p>
-        </>,
-        <>
-            <span>Workshops</span>
-            <p>Eternity Summerschool 2020</p>
-        </>,
-        <>
-            <span>Artikel</span>
-            <p>Rite Of Passage</p>
-        </>,
-    ];
-
-    const buttonKeys = [
-        "onderscheiding-orlando-ceder",
-        "docent-percussie-talentontwikkeling",
-        "projectleider-jeugd-talentontwikkeling",
-        "notting-hill-carnival",
-        "sankofa-media",
-        "sankofa-workshops",
-        "summerschool-2021",
-        "building-strong-communities",
-        "drum-academy",
-        "summerschool-2020",
-        "rite-of-passage",
-    ];
 
     const renderContent = (index: number) => {
         if (activeButton !== index) return null;
@@ -85,7 +43,6 @@ const Actualiteiten: React.FC = () => {
             case 0:
                 return (
                     <div>
-                        <h3>Onderscheiding Orlando Ceder</h3>
                         <p>
                             Artistiek directeur Orlando Ceder ontvangt Koninklijke onderscheiding voor zijn jarenlange
                             inzet voor muziek, talentontwikkeling en Afro-Surinaams cultureel erfgoed.
@@ -103,7 +60,6 @@ const Actualiteiten: React.FC = () => {
             case 1:
                 return (
                     <div>
-                        <h3>Vacature: Docent Percussie & Talentontwikkeling</h3>
                         <p>
                             Maak muziek die jonge mensen in beweging brengt. Geef percussielessen, bouw mee aan talent
                             en zie deelnemers groeien in ritme, zelfvertrouwen en performance.
@@ -114,7 +70,6 @@ const Actualiteiten: React.FC = () => {
             case 2:
                 return (
                     <div>
-                        <h3>Vacature: Projectleider Jeugd & Talentontwikkeling</h3>
                         <p>
                             Wil jij bijdragen aan de talenten van morgen? Coördineer inspirerende projecten voor
                             kinderen en jongeren en verbind deelnemers, docenten en partners binnen SEDA.
@@ -227,25 +182,41 @@ const Actualiteiten: React.FC = () => {
     };
 
     return (
-        <section className={styles.actual}>
-            <h2 className="page-subtitle">Actualiteiten</h2>
+        <section className={styles.actual} aria-labelledby="actual-title">
+            <div className={headingStyles.heading}>
+                <div>
+                    <span className={headingStyles.eyebrow}>Nieuws. Verhalen. Ontwikkelingen.</span>
+                    <h2 id="actual-title" className="page-subtitle">
+                        Actualiteiten
+                    </h2>
+                </div>
+                {/* <p>Ontdek wat er speelt bij Eternity Percussion.</p> */}
+            </div>
             <div className={styles.collapsible}>
-                <div className={styles.collapsibleControls}>
-                    {buttons.map((button, index) => (
-                        <div key={buttonKeys[index]} className={styles.collapsibleContainer}>
-                            <div className={styles.collapsibleButton}>
-                                <button
-                                    onClick={() => toggleCollapsible(index)}
-                                    className={activeButton === index ? styles.activeButton : ""}
-                                >
-                                    {button}
-                                </button>
-                            </div>
-                        </div>
+                <div className={styles.collapsibleControls} aria-label="Kies een actualiteit">
+                    {items.map((item, index) => (
+                        <button
+                            key={item.key}
+                            type="button"
+                            onClick={() => setActiveButton(index)}
+                            className={`${styles.collapsibleButton} ${activeButton === index ? styles.activeButton : ""}`}
+                            aria-pressed={activeButton === index}
+                            aria-controls="actual-content"
+                        >
+                            <span>{item.category}</span>
+                            <strong>{item.title}</strong>
+                        </button>
                     ))}
                 </div>
-                <div className={styles.collapsibleContent}>
-                    <div className={`${styles.collapsibleItem} ${styles.open}`}>{renderContent(activeButton)}</div>
+                <div
+                    key={items[activeButton].key}
+                    className={styles.collapsibleContent}
+                    id="actual-content"
+                    aria-live="polite"
+                >
+                    <span className={styles.collapsibleCategory}>{items[activeButton].category}</span>
+                    <h3>{items[activeButton].title}</h3>
+                    <div className={styles.collapsibleItem}>{renderContent(activeButton)}</div>
                 </div>
             </div>
         </section>

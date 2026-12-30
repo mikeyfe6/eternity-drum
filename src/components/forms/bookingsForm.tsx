@@ -72,7 +72,7 @@ const BookingsForm: React.FC = () => {
             .join("&");
     };
 
-    const handleSubmit = async (event: React.FormEvent<HTMLFormElement>, myForm: HTMLFormElement | null) => {
+    const handleSubmit = async (event: React.SyntheticEvent<HTMLFormElement>, myForm: HTMLFormElement | null) => {
         event.preventDefault();
 
         if (myForm !== null) {
@@ -90,7 +90,7 @@ const BookingsForm: React.FC = () => {
 
         setFieldErrors(validationErrors);
 
-        const errorMessages = Object.values(validationErrors).flatMap((error) => error);
+        const errorMessages = Object.values(validationErrors).flat();
 
         if (errorMessages.length > 0) {
             return;

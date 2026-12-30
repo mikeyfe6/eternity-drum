@@ -30,13 +30,7 @@ import {
     faAngleRight,
 } from "@fortawesome/free-solid-svg-icons";
 
-import {
-    faFacebook,
-    faInstagram,
-    faYoutube,
-    faWhatsapp,
-    faLinkedin,
-} from "@fortawesome/free-brands-svg-icons";
+import { faFacebook, faInstagram, faYoutube, faWhatsapp, faLinkedin } from "@fortawesome/free-brands-svg-icons";
 
 library.add(
     faHouseChimney,
@@ -65,7 +59,7 @@ library.add(
     // faLongArrowAltRight,
     // faLongArrowAltLeft,
     faAngleLeft,
-    faAngleRight
+    faAngleRight,
 );
 
 import Header from "./layout/header";
@@ -83,12 +77,10 @@ import "swiper/css/autoplay";
 
 import "../styles/layout.scss";
 
-const duration = 0.1;
-
 const variants = {
     initial: { opacity: 0 },
-    animate: { opacity: 1, transition: { duration } },
-    exit: { opacity: 0, transition: { duration } },
+    animate: { opacity: 1, transition: { duration: 0.35, ease: "easeOut" } },
+    exit: { opacity: 0, transition: { duration: 0.2, ease: "easeIn" } },
 };
 
 interface LayoutProps {
@@ -134,22 +126,14 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
             {pathname !== "/" && <hr className="fullwidth" />}
             <div className="eternity-wrapper">
                 <AnimatePresence mode="wait">
-                    <motion.main
-                        key={pathname}
-                        variants={variants}
-                        initial="initial"
-                        animate="animate"
-                        exit="exit"
-                    >
+                    <motion.main key={pathname} variants={variants} initial="initial" animate="animate" exit="exit">
                         {children}
                     </motion.main>
                 </AnimatePresence>
             </div>
             <Footer />
 
-            {isMobileMenuOpen && (
-                <div className="menu-modal" onClick={handleOverlayClick} />
-            )}
+            {isMobileMenuOpen && <div className="menu-modal" onClick={handleOverlayClick} />}
 
             <MobileMenu isOpen={isMobileMenuOpen} closeMenu={closeMobileMenu} />
 

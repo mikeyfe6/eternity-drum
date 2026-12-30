@@ -2,129 +2,121 @@
 
 @use "../../customs" as *;
 
-.posts {
-    @include container(1189);
+.post {
+    outline: 2px solid $primary-color;
+    outline-offset: -2px;
+    border-radius: $border-radius-md;
+    overflow: hidden;
+    position: relative;
+    flex-direction: column;
+    background: $primary-color;
 
-    > h2 {
-        text-align: center;
-        margin-bottom: rem-calc(20);
+    @include smooth-trans(outline-color);
+
+    &:hover,
+    &:focus-within {
+        outline-color: $secondary-color;
     }
 
-    > ul {
+    &:hover {
+        .post-link {
+            color: $secondary-color;
+        }
+
+        .post-image {
+            transform: scale(1.05);
+        }
+    }
+
+    > a {
+        display: block;
+        overflow: hidden;
+
+        .post-image {
+            width: 100%;
+            height: rem-calc(300);
+
+            @include smooth-trans(transform, 0.2s);
+        }
+    }
+
+    > div {
+        padding: rem-calc(16);
         display: flex;
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: rem-calc(32);
+        flex-direction: column;
+        flex-grow: 1;
 
-        > li {
-            outline: 2px solid $primary-color;
-            border-radius: $border-radius-md;
-            overflow: hidden;
-            position: relative;
-            display: flex;
-            flex-direction: column;
-            background: linear-gradient(
-                45deg,
-                $primary-color,
-                color.scale($primary-color, $lightness: 25%)
-            );
+        @include mobile {
+            min-height: rem-calc(275);
+        }
 
-            @include smooth-trans(all);
-            @include box-shadow;
+        > h3 {
+            a.post-link {
+                color: $white-color;
 
-            @include compact {
-                max-width: rem-calc(375);
-            }
+                @include clamp(2);
 
-            &:hover {
-                outline-color: $link-color;
+                @include fluid-typing(24, 28);
 
-                .post {
-                    &-link {
-                        color: $secondary-color;
-                    }
-
-                    &-image {
-                        transform: scale(1.05);
-                    }
+                &:hover {
+                    color: $secondary-color;
                 }
+            }
+        }
+
+        > span {
+            position: absolute;
+            top: rem-calc(16);
+            right: rem-calc(16);
+            background-color: $secondary-color;
+            color: $primary-color;
+            padding: rem-calc(5 10);
+            border-radius: $border-radius-xs;
+            font-size: rem-calc(12);
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+        > p {
+            margin: rem-calc(12 0 32);
+            color: $white-color;
+
+            @include clamp(4);
+
+            @include fluid-typing(16, 18);
+        }
+
+        > hr {
+            height: rem-calc(3);
+            border-width: 0;
+            color: color.adjust($dark-grey, $alpha: -0.9);
+            background-color: color.adjust($dark-grey, $alpha: -0.9);
+            margin: auto rem-calc(0 16);
+        }
+
+        > div {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            > time {
+                font-size: rem-calc(14);
+                color: color.adjust($white-color, $lightness: -25%);
             }
 
             > a {
-                overflow: hidden;
+                @include link;
 
-                /* stylelint-disable-next-line no-descending-specificity */
-                .post-image {
-                    height: rem-calc(300);
+                color: $secondary-color;
 
-                    @include smooth-trans(transform, 0.2s);
-                }
-            }
-
-            > div {
-                padding: rem-calc(16);
-                display: flex;
-                flex-direction: column;
-                flex-grow: 1;
-
-                @include mobile {
-                    min-height: 275px;
-                }
-
-                > h3 {
-                    a.post-link {
-                        color: $white-color;
-
-                        @include clamp(2);
-
-                        @include fluid-typing(24, 28);
-
-                        &:hover {
-                            color: color.adjust($link-color, $lightness: 10%);
-                        }
-                    }
-                }
-
-                > span {
-                    position: absolute;
-                    top: rem-calc(16);
-                    right: rem-calc(16);
-                    background-color: $primary-color;
+                &:hover {
                     color: $white-color;
-                    padding: rem-calc(4 8);
-                    border-radius: $border-radius-sm;
                 }
 
-                > p {
-                    margin: rem-calc(12 0 32);
-                    color: $white-color;
-
-                    @include clamp(4);
-
-                    @include fluid-typing(16, 18);
-                }
-
-                > hr {
-                    height: rem-calc(3);
-                    border-width: 0;
-                    color: color.adjust($dark-grey, $alpha: -0.9);
-                    background-color: color.adjust($dark-grey, $alpha: -0.9);
-                    margin: auto rem-calc(0 16);
-                }
-
-                > div {
-                    display: flex;
-                    justify-content: space-between;
-                    align-items: center;
-
-                    > time {
-                        font-size: rem-calc(14);
-                        color: color.adjust($white-color, $lightness: -25%);
-                    }
-
-                    > a {
-                        @include link;
-                    }
+                &:focus-visible {
+                    outline: 2px solid $secondary-color;
+                    outline-offset: 3px;
                 }
             }
         }

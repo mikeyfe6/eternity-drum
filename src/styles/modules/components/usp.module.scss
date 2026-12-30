@@ -1,0 +1,86 @@
+@use "../../customs" as *;
+
+.usp {
+    @include space;
+}
+
+.panel {
+    padding: rem-calc(28 20);
+    border-radius: $border-radius-md;
+    background: $smoke-color;
+    color: $primary-color;
+
+    @include mobile {
+        padding: rem-calc(40);
+    }
+}
+
+.heading {
+    max-width: rem-calc(680);
+    margin-bottom: rem-calc(32);
+
+    > span {
+        color: $primary-color;
+        font-size: rem-calc(13);
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+    }
+
+    h2 {
+        margin: rem-calc(8 0);
+        color: $primary-color;
+    }
+
+    p {
+        line-height: 1.6;
+    }
+}
+
+.list {
+    display: grid;
+    gap: rem-calc(28);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    @include phablet {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: rem-calc(32);
+    }
+
+    li {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        padding-top: rem-calc(20);
+        border-top: 3px solid $secondary-color;
+    }
+
+    h3 {
+        margin: rem-calc(0 0 8);
+        color: $primary-color;
+    }
+
+    p {
+        margin-bottom: rem-calc(20);
+        line-height: 1.6;
+    }
+
+    a {
+        margin-top: auto;
+        color: $primary-color;
+        font-weight: 700;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+
+        &:hover {
+            text-decoration-thickness: 2px;
+        }
+
+        &:focus-visible {
+            outline: 3px solid $primary-color;
+            outline-offset: 4px;
+        }
+    }
+}

@@ -1,27 +1,71 @@
 @use "../../customs" as *;
 
+.intro {
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: rem-calc(24);
+    margin: rem-calc(0 0 32);
+    padding: rem-calc(24 20);
+    background: $primary-color;
+
+    @include full-width;
+
+    @include mobile {
+        @include full-width-reset;
+
+        flex-direction: row;
+        align-items: center;
+        margin-top: rem-calc(24);
+        padding: rem-calc(28 32);
+        border-radius: $border-radius-md;
+    }
+
+    h1 {
+        margin: 0;
+        padding: rem-calc(0 0 0 16);
+        border-left: rem-calc(5) solid $secondary-color;
+        color: $white-color;
+        font-size: clamp(2rem, 3vw, 3.5rem);
+        line-height: 1;
+    }
+}
+
 .homepage {
+    padding: rem-calc(24 20);
+    // border-left: rem-calc(6) solid $secondary-color;
+    border-radius: $border-radius-md;
+    background: $smoke-color;
+
+    @include phablet {
+        margin-top: rem-calc(24);
+        padding: rem-calc(36 40);
+        column-count: 2;
+        column-gap: rem-calc(48);
+    }
+
     > p {
         max-width: 75ch;
-        line-height: rem-calc(28);
+        break-inside: avoid;
+        line-height: 1.6;
 
         @include fluid-typing(18, 22);
 
-        @include mobile {
-            line-height: rem-calc(32);
-        }
-
         &:first-of-type {
-            margin-bottom: rem-calc(32);
+            margin-bottom: rem-calc(24);
             font-weight: 600;
+
+            @include phablet {
+                margin-bottom: 0;
+            }
         }
 
         > a {
             @include link;
-        }
-    }
 
-    @include phablet {
-        margin-top: rem-calc(24);
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
     }
 }

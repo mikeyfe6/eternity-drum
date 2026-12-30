@@ -8,9 +8,12 @@ import Hero from "../components/layout/heroslider";
 import WhiteSpace from "../components/layout/whitespace";
 
 import CtaButtons from "../components/ui/cta";
-import Collapsible from "../components/ui/actual";
+import Projecten from "../components/ui/projects";
+import Usp from "../components/ui/usp";
+import Agenda from "../components/ui/agenda";
+import Actualiteiten from "../components/ui/actual";
 import Berichten from "../components/ui/posts";
-import Courses from "../components/ui/courses";
+// import Courses from "../components/ui/courses";
 import Partners from "../components/ui/partners";
 
 import { Seo } from "../components/seo";
@@ -23,8 +26,8 @@ const Index: React.FC<PageProps> = () => {
     return (
         <>
             <Hero />
-            <section className="page-intro home-intro">
-                <h1 className="page-title">{companyName}</h1>
+            <section className={styles.intro}>
+                <h1>{companyName}</h1>
                 <CtaButtons />
             </section>
 
@@ -43,15 +46,25 @@ const Index: React.FC<PageProps> = () => {
                 </p>
             </section>
 
-            <Collapsible />
+            {/* <WhiteSpace /> */}
+
+            <Projecten />
+
+            <Usp />
+
+            {/* <WhiteSpace /> */}
+
+            <Actualiteiten />
 
             <WhiteSpace />
 
             <Berichten />
 
-            <WhiteSpace />
+            <Agenda />
 
-            <Courses />
+            {/* <WhiteSpace /> */}
+
+            {/* <Courses /> */}
 
             <Partners />
         </>
